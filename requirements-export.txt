@@ -1,0 +1,3 @@
+# Solo para descargar y convertir el modelo a OpenVINO IR INT4 (una vez)
+optimum-intel[openvino]==2.3.0
+nncf==3.5.0

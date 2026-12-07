@@ -1,0 +1,28 @@
+# Politica del agente CardioEvidence Local.
+# [bloqueada]: limites de seguridad. Solo los cambia un administrador editando
+#              este archivo y actualizando su hash en el README. Ni el agente
+#              ni variables de entorno pueden sobrescribirlos.
+# [ajustable]: parametros operativos sin impacto en seguridad. Se pueden
+#              cambiar aqui o con variables CE_<NOMBRE> (ver env_example).
+
+[bloqueada]
+herramientas_permitidas = ["leer_lote", "redactar_datos", "cribar", "extraer", "escribir_tabla", "buscar_pubmed"]
+dominios_permitidos = ["eutils.ncbi.nlm.nih.gov"]   # solo si usar_pubmed = true
+host_servidor = "127.0.0.1"                          # nunca 0.0.0.0
+puerto_servidor = 8765
+redactar_datos_personales = true
+aprobacion_humana_para_escribir = true
+dispositivos_permitidos = ["CPU", "GPU", "NPU"]
+skills_validadas = ["cribado", "cribado_v1", "extraccion"]
+
+[ajustable]
+dir_modelo = "models/qwen2.5-1.5b-instruct-int4-ov"
+dispositivo = "CPU"
+modo_cribado = "v2"            # v2: el modelo reporta hechos y el agente decide con reglas; v1: el modelo decide directo
+max_tokens_cribado = 96
+max_tokens_extraccion = 192
+salida_estructurada = true
+usar_pubmed = false
+tiempo_limite_segundos = 120
+dir_salida = "out"
+dir_logs = "logs"

@@ -1,0 +1,11 @@
+# Copia este archivo como .env (no se sube al repositorio).
+# Solo se aceptan claves de la seccion [ajustable] de policy.toml.
+# Intentar fijar una clave bloqueada (p. ej. CE_HOST_SERVIDOR) se rechaza y se registra.
+CE_DIR_MODELO=models/qwen2.5-1.5b-instruct-int4-ov
+CE_DISPOSITIVO=CPU
+CE_MAX_TOKENS_EXTRACCION=192
+CE_SALIDA_ESTRUCTURADA=true
+CE_USAR_PUBMED=false
+# El agente no necesita llaves ni tokens. Si algun dia usas la API de PubMed
+# con llave, ponla aqui y nunca en el codigo:
+# NCBI_API_KEY=

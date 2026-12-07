@@ -1,0 +1,42 @@
+{
+ "CE-001": {
+  "decision": "incluir",
+  "senal": "PCG"
+ },
+ "CE-002": {
+  "decision": "incluir",
+  "senal": "ECG"
+ },
+ "CE-003": {
+  "decision": "incluir",
+  "senal": "PCG+ECG"
+ },
+ "CE-004": {
+  "decision": "excluir",
+  "senal": "ninguna"
+ },
+ "CE-005": {
+  "decision": "excluir",
+  "senal": "PCG"
+ },
+ "CE-006": {
+  "decision": "incluir",
+  "senal": "PCG"
+ },
+ "CE-007": {
+  "decision": "excluir",
+  "senal": "ECG"
+ },
+ "CE-008": {
+  "decision": "incluir",
+  "senal": "PCG"
+ },
+ "CE-009": {
+  "decision": "excluir",
+  "senal": "ninguna"
+ },
+ "CE-010": {
+  "decision": "incluir",
+  "senal": "ECG"
+ }
+}

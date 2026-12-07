@@ -1,0 +1,19 @@
+{
+  "sistema": "Windows 11 (10.0.26300)",
+  "cpu": "Intel(R) Core(TM) i7-14700KF",
+  "nucleos_fisicos": 20,
+  "hilos": 28,
+  "ram_total_gb": 63.8,
+  "ram_disponible_gb": 42.9,
+  "disco_libre_gb": 858.3,
+  "gpu_nvidia": [
+    "NVIDIA GeForce RTX 4080 SUPER, 16376 MiB"
+  ],
+  "openvino": "2026.5.0-23836-f36b4c17f38-releases/2026/5",
+  "dispositivos_openvino": {
+    "CPU": "Intel(R) Core(TM) i7-14700KF",
+    "GPU": "NVIDIA GeForce RTX 4080 SUPER (dGPU)"
+  },
+  "npu_disponible": false,
+  "python": "3.14.5"
+}
