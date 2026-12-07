@@ -1,3 +1,4 @@
 # Solo para descargar y convertir el modelo a OpenVINO IR INT4 (una vez)
 optimum-intel[openvino]==2.3.0
 nncf==3.5.0
+datasets  # optimum usa un conjunto de calibracion (compresion INT4 con datos) para este modelo

@@ -3,6 +3,7 @@ o a un dominio de la lista permitida. Se instala antes de cargar el modelo."""
 import ipaddress
 import os
 import socket
+import urllib.request
 
 _original_connect = socket.socket.connect
 _original_getaddrinfo = socket.getaddrinfo
@@ -53,6 +54,8 @@ def instalar(dominios_permitidos, auditoria=None):
     # Ignora proxies del sistema: toda salida debe pasar por esta guardia
     for var in [v for v in os.environ if v.lower() in ("http_proxy", "https_proxy", "all_proxy")]:
         os.environ.pop(var)
+    # urllib tambien lee proxies del registro de Windows: se instala un opener sin proxies
+    urllib.request.install_opener(urllib.request.build_opener(urllib.request.ProxyHandler({})))
     _estado["permitidos"] = set(dominios_permitidos)
     _estado["auditoria"] = auditoria
     _estado["ips_permitidas"] = set()  # se llena al resolver un dominio permitido
